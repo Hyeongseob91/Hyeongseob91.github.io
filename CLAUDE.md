@@ -36,9 +36,11 @@ images/aboutme·companies·navigation, 프로젝트 이미지, wigtn/, docs/)과
   4월부터 FDE Lead였던 것처럼 읽히게 이전 직함을 지우지 않는다.
   **Qwen Ambassador는 본인 직함이다** (2026-12-17 Qwen Team(Alibaba) 선정 메일). Qwen Team이 부여한 직함이라
   Current positions에 두지만 고용이 아니므로 Work experience에는 넣지 않고, cv는 **Community** 섹션에만 둔다
-  (기간 "Dec 2026 - Present", 소속 줄 "Qwen Team, Alibaba", 불릿은 선정 메일 문구 기반 "Selected from thousands of
-  applicants to the Qwen Ambassador Program."). Dev/Event 유형은 확인되지 않았으므로 쓰지 않는다. "Global" 같은
-  공식 명칭에 없는 수식어, Discord에서 센 인원수(99명 등 비공식 수치)는 쓰지 않는다. 활동 실적은 실제로 생긴 뒤에
+  (기간 "Dec 2026 - Present", 소속 줄 "Qwen Team, Alibaba", 불릿 "One of about 100 ambassadors worldwide as of Dec 2026.").
+  인원 근거는 2026-12-24 Discord @Qwen Ambassador 역할 목록 99명이다(비공식 수치라 "about"과 기준월을 붙인다; 사용자 지시).
+  공식 인원이 공개되면 그 숫자로 바꾼다. "Selected from thousands of applicants" 같은 선정 메일 상투 문구는 쓰지 않는다
+  (사용자 판단 2026-12-24). Dev/Event 유형은 확인되지 않았으므로 쓰지 않는다. "Global" 같은
+  공식 명칭에 없는 수식어는 쓰지 않는다. 활동 실적은 실제로 생긴 뒤에
   불릿으로 추가한다. 아래 LangChain 앰버서더(Braincrew 대표)와 섞어 쓰지 않는다. Braincrew = "a deep-tech AI company in South Korea
   led by Korea's LangChain Global Ambassador". 앰버서더는 **Braincrew 대표**이지 본인이 아니다: "home to",
   "with" 등 본인이 앰버서더로 읽힐 수 있는 표현 금지, "led by"로 대표에게 귀속시킨다.
