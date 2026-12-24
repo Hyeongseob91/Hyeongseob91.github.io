@@ -3,7 +3,7 @@
 ## Project Overview
 김형섭(Hyeong-seob Kim, Harrison)의 개인 홈페이지 (GitHub Pages 배포).
 al-folio 스타일의 영문 academic 페이지가 메인이며, 포지셔닝은
-"연구를 기반으로 사회 시스템을 AX 전환하는 AI Research Engineer & Founder".
+"연구를 기반으로 사회 시스템을 AX 전환하는 FDE Lead & Founder" (2026-12-24, Braincrew 직함 변경 반영).
 
 ## Tech Stack
 - Vanilla HTML/CSS (JavaScript 없음)
@@ -26,7 +26,20 @@ images/aboutme·companies·navigation, 프로젝트 이미지, wigtn/, docs/)과
 
 ## Content Rules
 - **직책 표기**: index About의 현재 직책 목록은 "Current positions" 라벨 아래 괄호 없이 한 줄씩:
-  Founder & CEO at WIGTN / AI Research Engineer at Braincrew (2026-11-21, RAPIDS LAB 줄 제거). 회사 설명은 bio 문단이 담당한다. Braincrew = "a deep-tech AI company in South Korea
+  Founder & CEO at WIGTN / FDE Lead at Braincrew / Qwen Ambassador (2026-11-21, RAPIDS LAB 줄 제거;
+  2026-12-24, Qwen Ambassador 줄 추가와 Braincrew 직함 변경). 회사 설명은 bio 문단이 담당한다.
+  **Braincrew 직함은 "FDE Lead"** (사용자 지시 2026-12-24; 사내 직함 FDE Team Lead를 짧게 쓴 것).
+  "FDE Team Lead"·"Head of FDE"·"Forward Deployed Engineering Lead" 같은 변형은 쓰지 않는다. FDE의 풀이는 bio 첫 문단에서
+  "lead the forward deployed engineering team"으로 한 번만 한다. 경력 표기(2026-12-24 사용자 선택): cv Braincrew 항목은
+  기간 칸을 입사일 기준 "Apr 2026 - Present"로 두고 역할 줄을 둘로 나눈다: "FDE Lead (Dec 2026 - Present)" /
+  "AI Research Engineer, Research Engineering Team (Apr 2026 - Dec 2026)". index 경력은 직책 한 줄 "FDE Lead"만.
+  4월부터 FDE Lead였던 것처럼 읽히게 이전 직함을 지우지 않는다.
+  **Qwen Ambassador는 본인 직함이다** (2026-12-17 Qwen Team(Alibaba) 선정 메일). Qwen Team이 부여한 직함이라
+  Current positions에 두지만 고용이 아니므로 Work experience에는 넣지 않고, cv는 **Community** 섹션에만 둔다
+  (기간 "Dec 2026 - Present", 소속 줄 "Qwen Team, Alibaba", 불릿은 선정 메일 문구 기반 "Selected from thousands of
+  applicants to the Qwen Ambassador Program."). Dev/Event 유형은 확인되지 않았으므로 쓰지 않는다. "Global" 같은
+  공식 명칭에 없는 수식어, Discord에서 센 인원수(99명 등 비공식 수치)는 쓰지 않는다. 활동 실적은 실제로 생긴 뒤에
+  불릿으로 추가한다. 아래 LangChain 앰버서더(Braincrew 대표)와 섞어 쓰지 않는다. Braincrew = "a deep-tech AI company in South Korea
   led by Korea's LangChain Global Ambassador". 앰버서더는 **Braincrew 대표**이지 본인이 아니다: "home to",
   "with" 등 본인이 앰버서더로 읽힐 수 있는 표현 금지, "led by"로 대표에게 귀속시킨다.
   "LangChain Global Partner" 표현 금지 (공식 파트너 계약 없음).
@@ -84,7 +97,7 @@ images/aboutme·companies·navigation, 프로젝트 이미지, wigtn/, docs/)과
 - **em-dash(—) 사용 금지**: 콜론이나 마침표로 대체. 프로젝트 제목 구분자도 콜론.
 - **메인은 간결하게**: 프로젝트 상세·경력 불릿은 cv.html에만. 메인 experience는 직책 한 줄.
 - **CV 섹션 순서**: Interests → Publications → Talks → Experience → Projects → Hackathons →
-  Education → Honors → Certifications (연구 시그널 우선).
+  Education → Honors → Community → Certifications (연구 시그널 우선; Community는 2026-12-24 추가).
 - **이메일 아이콘**: 표준 `mailto:harrison@wigtn.com` (Gmail compose URL 금지).
 - 제거된 것들 (재도입 금지): K-Digital Training 항목, toy projects, Tech Report(reports/),
   한국어 메인 페이지, 구 영문 미러 포트폴리오(`en/`, 2026-11-21 삭제), "To appear"/"upcoming" 등 시한성 표기는 시점 지나면 즉시 제거.

@@ -1,6 +1,6 @@
 # Hyeong-seob Kim
 
-Academic homepage of Hyeong-seob Kim (Harrison Kim), AI Research Engineer at Braincrew and founder and CEO of WIGTN.
+Academic homepage of Hyeong-seob Kim (Harrison Kim), FDE Lead at Braincrew and founder and CEO of WIGTN.
 
 **Live site**: https://hyeongseob91.github.io ([CV](https://hyeongseob91.github.io/cv.html))
 
